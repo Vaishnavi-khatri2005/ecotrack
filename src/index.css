@@ -1,0 +1,10 @@
+/* Reset and Base index.css */
+:root {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  background-color: #090a0f;
+  color: #f1f3f9;
+}
